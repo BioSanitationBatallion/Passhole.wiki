@@ -1,7 +1,7 @@
 The following installs passhole to a single-user machine.  Though you use a browser to access it, you do not need an Internet connection.  To access it from more than one machine, take a look at *Other Information* below.
 
 1. Look through the code and make sure your passwords aren't getting flung across the Internet to some gangster's house.
-2. Install PHP, remembering to:
+2. Install [PHP](http://php.net/downloads.php), remembering to:
   - Copy php.ini-production to php.ini
   - Uncomment ";extension-php_sqlite3.dll", ie. Remove the semi-colon.
 3. Copy this repository to your machine somewhere. eg. 'c:\Users\richard\Documents\passhole'
