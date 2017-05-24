@@ -1,4 +1,4 @@
-### Install
+The following installs passhole to a single-user machine.  Though you use a browser to access it, you do not need an Internet connection.  To access it from more than one machine, take a look at *Other Information* below.
 
 1. Look through the code and make sure your passwords aren't getting flung across the Internet to some gangster's house.
 2. Install PHP, remembering to:
@@ -8,5 +8,11 @@
 4. Pick a location for your Sqlite3 database file outside the path in #2. eg. 'c:/Users/richard/Documents/passhole.sqlite3'
 5. Change $TEST_STRING to something unique.  eg. 'fadsfadsfdv45097gfhj$#@@'
 6. Start the PHP development server. eg. Open a cmd window, type "cd Documents\passhole", then type "c:\php\php.exe -S localhost:8000"
+7. Start your favourite browser and browse to http://localhost:8000.
    
 Every time you start your machine you'll have to do #6 again, or you can script it to run on startup.
+
+### Other information
+If you want it visible to everyone on your network, you can change the commandline in #6 to "c:\php\php.exe 0.0.0.0:8000."  This is not safe if you don't trust your network, or you are directly connected to the Internet.
+
+Of course, if you already have a PHP-enabled webserver installed, you just have to do options #3-5.  Since you're running a webserver, I don't have to tell you that running this sans SSL is Very Bad as your passwords would be transmitted unencrypted across the Intertubes.
