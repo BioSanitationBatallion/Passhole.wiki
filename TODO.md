@@ -1,3 +1,5 @@
 In no particular order:
-- Make it PDO.
-- Add groups.
+
+### TODO
+- Why didn't I use PDO?
+- Group password entries.  Things get clumsy when there are a lot of them.
