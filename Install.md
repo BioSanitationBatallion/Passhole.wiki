@@ -9,6 +9,8 @@ The following installs passhole to a single-user machine.  Though you use a brow
 5. Change $TEST_STRING to something unique.  eg. 'fadsfadsfdv45097gfhj$#@@'
 6. Start the PHP development server. eg. Open a cmd window, type "cd Documents\passhole", then type "c:\php\php.exe -S localhost:8000"
 7. Start your favourite browser and browse to http://localhost:8000.
+8. When you click on a password field, you are notified that the password has been copied to your clipboard.
+9. Paste it wherever you want and you're away to the races!
    
 Every time you start your machine you'll have to do #6 again, or you can script it to run on startup.
 
