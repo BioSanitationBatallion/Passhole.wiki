@@ -5,7 +5,7 @@ The following installs passhole to a single-user machine.  Though you use a brow
   - Copy php.ini-production to php.ini
   - Uncomment ";extension-php_sqlite3.dll", ie. Remove the semi-colon.
 3. Copy this repository to your machine somewhere. eg. 'c:\Users\richard\Documents\passhole'
-4. Pick a location for your Sqlite3 database file outside the path in #2. eg. 'c:/Users/richard/Documents/passhole.sqlite3'
+4. Pick a location for your Sqlite3 database file outside the path in #2. eg. 'c:/Users/richard/Documents/passhole.sqlite3'.  Update $db_name in config.php to reflect it.  You don't have to create the file, passhole will do that for you.
 5. Change $TEST_STRING to something unique.  eg. 'fadsfadsfdv45097gfhj$#@@'
 6. Start the PHP development server. eg. Open a cmd window, type "cd Documents\passhole", then type "c:\php\php.exe -S localhost:8000"
 7. Start your favourite browser and browse to http://localhost:8000.
